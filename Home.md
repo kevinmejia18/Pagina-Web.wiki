@@ -1,3 +1,5 @@
 # DESCRIPCIÓN DEL MAPA
 ![Diagrama en blanco](https://user-images.githubusercontent.com/67111331/89252930-c6079e00-d5e0-11ea-91ab-f5ba10b3dec0.png)
-PUEBLITO PAISA
+# PUEBLITO PAISA
+![Pueblitopaisa](https://user-images.githubusercontent.com/67111331/89253383-1cc1a780-d5e2-11ea-9edf-8ba01b206dfe.jpg)
+# Los antioqueños son personas muy orgullosas de sus orígenes y sus tradiciones. La gente en Medellín ama a su ciudad y eso se refleja en la calle y en el trato que tienen con los turistas. Uno de los sitios que resume este sentimiento de orgullo, es el Pueblito Paisa, un centro de recreación y turismo de 33 hectáreas y con una increíble vista de Medellín, Réplica de un pueblo antioqueño. El Cerro Nutibara,conserva su entorno natural y facilita divisar casi la totalidad de la urbe, allí se albergan 61 especies de flora silvestre y acoge aves migratoria;El Pueblito Paisa representa cualquier pueblo de Antioquia. Está construido como se construían los pueblos antiguamente. Cuenta con una plaza en piedra, una fuente, una iglesia, una casa cural, la alcaldía, la barbería y la escuela, que son característicos de los pueblos tradicionales, Además de esto, el Pueblito Paisa tiene un teatro al aire libre, senderos peatonales, esculturas, plazoletas, miradores, restaurantes, parqueaderos, zonas de descanso y quioscos. Todo enmarcado en una arquitectura típica de la zona.
